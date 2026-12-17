@@ -1,0 +1,426 @@
+{
+  "harness_route": "/home/santix/Documents/CS-wallet-experiment",
+  "signatures": {
+    "algorithm": "sha256",
+    "harness": "e6c0a6a06901e74d98af8ba578c6d6b1570dc74436a3d7031413c0ed2ba4ff3b",
+    "graph": "4d1b8d2aa20bcb8385d195ba9cbb2d8205da5a77807c22382fd78966ba63e54a",
+    "modules": {
+      "architecture": {
+        "specification": "7db611005d957e0414c5549a262d0ba5af7bea89a5381edb398fba0a2963b76c",
+        "context": "c022e3450cdac8b6beba31bec066d99e04fdeef386f1e6e5e6c16279570077b0",
+        "sat_version": 1,
+        "sat_signature": "16418a0dfa4cf08b2de82dcf6ead0c9acd32ca85eec5552252dc707eaab81468"
+      },
+      "access": {
+        "specification": "8b7bff4d5ddaa38096b8280887b633ba4bfb7ee1a5ee9fe044498e259a1df8bb",
+        "context": "a4ee6e776fcca12304f09261a968445d9cd816652d34018be2425c539dd38ef2",
+        "sat_version": 1,
+        "sat_signature": "65205e71ab95a6b45d2ac88c807feda5f45550f2b06997eefea902cbb906fa0d"
+      },
+      "ledger": {
+        "specification": "71b9ac4f641e63fc8245e085af0e5b17aea20c886e23cf476a0eb800f1e1f62a",
+        "context": "cc535fc3d46f2c2db11d2e3629b626ef5fa6f465260047c522cecc1c506aa08c",
+        "sat_version": 1,
+        "sat_signature": "b99d9b35bd0ca4a9dfc2572fe6fc1d021fedf550ab4a37e012ad5f2cabbc1de1"
+      }
+    }
+  },
+  "schema_version": 1,
+  "execution_id": "ee-9d948326-1623-49b9-8d6c-9f6e6d288bd3",
+  "repository": "/home/santix/Documents/prueba_harness",
+  "base_commit": "20bbea339d70f86346c9824302add8ddc4834da8",
+  "mode": "monothread",
+  "status": "completed",
+  "current_tasks": [],
+  "sequence": 3,
+  "tasks": {
+    "architecture": {
+      "status": "completed",
+      "revision": 1,
+      "context_signature": "c022e3450cdac8b6beba31bec066d99e04fdeef386f1e6e5e6c16279570077b0",
+      "attempts_used": 1,
+      "max_attempts": 3,
+      "attempts_remaining": 2,
+      "thread_id": "thread-690bf83b-0861-4d9c-b9f5-f3da147157bd",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium",
+      "last_reasoning_summary": "Extraje la infraestructura HTTP/JSON a architecture.js y conecté el servidor mediante inyección de dependencias. Verifiqué las dependencias entre artefactos y la independencia del modelo. Las cuatro pruebas de aceptación pasaron con transporte en memoria, incluida la concurrencia de débitos y compensaciones.",
+      "last_feedback": "All acceptance tests passed.",
+      "blocked_by": [],
+      "sat": {
+        "version": 1,
+        "path": "architecture/sat.v1.js",
+        "signature": "16418a0dfa4cf08b2de82dcf6ead0c9acd32ca85eec5552252dc707eaab81468",
+        "context_signature": "c022e3450cdac8b6beba31bec066d99e04fdeef386f1e6e5e6c16279570077b0",
+        "reason": "Reviewed Controller–Service–Model dependency direction and R-012/R-016 against the architecture pair.",
+        "status": "passed",
+        "last_result": {
+          "module_id": "architecture",
+          "sat_version": 1,
+          "status": "passed",
+          "summary": {
+            "total": 3,
+            "passed": 3,
+            "failed": 0
+          },
+          "results": [
+            {
+              "requirement_id": "R-012",
+              "property": "HTTP controller uses the ledger service and has no direct model import",
+              "status": "passed"
+            },
+            {
+              "requirement_id": "R-016",
+              "property": "Ledger service owns the model dependency and the model has no upward dependency",
+              "status": "passed"
+            },
+            {
+              "requirement_id": "R-022",
+              "property": "Application factory builds an HTTP server",
+              "status": "passed"
+            }
+          ]
+        }
+      },
+      "sat_reviews": [
+        {
+          "version": 1,
+          "signature": "16418a0dfa4cf08b2de82dcf6ead0c9acd32ca85eec5552252dc707eaab81468",
+          "reason": "Reviewed Controller–Service–Model dependency direction and R-012/R-016 against the architecture pair.",
+          "context_signature": "c022e3450cdac8b6beba31bec066d99e04fdeef386f1e6e5e6c16279570077b0",
+          "reviewed_at": "2026-12-10T23:14:02.455Z"
+        }
+      ],
+      "history": [
+        {
+          "revision": 1,
+          "sequence": 1,
+          "attempt": 1,
+          "attempts_used": 1,
+          "max_attempts": 3,
+          "attempts_remaining": 2,
+          "thread_id": "thread-690bf83b-0861-4d9c-b9f5-f3da147157bd",
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "medium",
+          "workspace": "/home/santix/Documents/prueba_harness/.git/haku-worktrees/ee-9d948326-1623-49b9-8d6c-9f6e6d288bd3/architecture-r1-be849ab4-2790-4632-ae09-a7688338cba5",
+          "status": "completed",
+          "reasoning_summary": "Extraje la infraestructura HTTP/JSON a architecture.js y conecté el servidor mediante inyección de dependencias. Verifiqué las dependencias entre artefactos y la independencia del modelo. Las cuatro pruebas de aceptación pasaron con transporte en memoria, incluida la concurrencia de débitos y compensaciones.",
+          "feedback": "All acceptance tests passed.",
+          "sat_version": 1,
+          "reserved_sat_version": 1,
+          "sat_result": {
+            "module_id": "architecture",
+            "sat_version": 1,
+            "status": "passed",
+            "summary": {
+              "total": 3,
+              "passed": 3,
+              "failed": 0
+            },
+            "results": [
+              {
+                "requirement_id": "R-012",
+                "property": "HTTP controller uses the ledger service and has no direct model import",
+                "status": "passed"
+              },
+              {
+                "requirement_id": "R-016",
+                "property": "Ledger service owns the model dependency and the model has no upward dependency",
+                "status": "passed"
+              },
+              {
+                "requirement_id": "R-022",
+                "property": "Application factory builds an HTTP server",
+                "status": "passed"
+              }
+            ]
+          },
+          "started_at": "2026-12-10T23:14:02.468Z",
+          "finished_at": "2026-12-10T23:15:21.495Z",
+          "sat_pending": false,
+          "cause": null
+        }
+      ],
+      "revalidations": [],
+      "workspace": "/home/santix/Documents/prueba_harness/.git/haku-worktrees/ee-9d948326-1623-49b9-8d6c-9f6e6d288bd3/architecture-r1-be849ab4-2790-4632-ae09-a7688338cba5",
+      "workspace_base": "20bbea339d70f86346c9824302add8ddc4834da8",
+      "dependency_commits": {},
+      "awaiting_sat": false,
+      "last_tree": "2fcd24ae75227e82549180259172094f14f1481c",
+      "implementation_commit": "daeabdbd3849ac056e61732d98d50d393e904608",
+      "accepted_tree": "2fcd24ae75227e82549180259172094f14f1481c"
+    },
+    "access": {
+      "status": "completed",
+      "revision": 1,
+      "context_signature": "a4ee6e776fcca12304f09261a968445d9cd816652d34018be2425c539dd38ef2",
+      "attempts_used": 1,
+      "max_attempts": 3,
+      "attempts_remaining": 2,
+      "thread_id": "thread-690bf83b-0861-4d9c-b9f5-f3da147157bd",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium",
+      "last_reasoning_summary": "Centralicé en access.js la validación Bearer [redacted] las reglas de rol, cuenta propia, lectura de transacciones y compensación. El controlador aplica esas reglas antes de invocar el servicio monetario. Pasaron en memoria las cuatro pruebas de aceptación y una comprobación adicional de encabezados inválidos, cuenta propia y ausencia de credenciales en las respuestas.",
+      "last_feedback": "All acceptance tests passed.",
+      "blocked_by": [],
+      "sat": {
+        "version": 1,
+        "path": "modules/access/sat.v1.js",
+        "signature": "65205e71ab95a6b45d2ac88c807feda5f45550f2b06997eefea902cbb906fa0d",
+        "context_signature": "a4ee6e776fcca12304f09261a968445d9cd816652d34018be2425c539dd38ef2",
+        "reason": "Reviewed R-001 and R-017–R-019 against Authenticated, CredentialFailure, and the fixed participants.",
+        "status": "passed",
+        "last_result": {
+          "module_id": "access",
+          "sat_version": 1,
+          "status": "passed",
+          "summary": {
+            "total": 3,
+            "passed": 3,
+            "failed": 0
+          },
+          "results": [
+            {
+              "requirement_id": "R-001",
+              "property": "Five immutable identities correspond to the specified owners and opening balances",
+              "status": "passed"
+            },
+            {
+              "requirement_id": "R-018",
+              "property": "Each of the five distinct fixture credentials resolves the correct actor and role",
+              "status": "passed"
+            },
+            {
+              "requirement_id": "R-017",
+              "property": "Missing, invalid, malformed, and duplicate authorizations fail",
+              "status": "passed"
+            }
+          ]
+        }
+      },
+      "sat_reviews": [
+        {
+          "version": 1,
+          "signature": "65205e71ab95a6b45d2ac88c807feda5f45550f2b06997eefea902cbb906fa0d",
+          "reason": "Reviewed R-001 and R-017–R-019 against Authenticated, CredentialFailure, and the fixed participants.",
+          "context_signature": "a4ee6e776fcca12304f09261a968445d9cd816652d34018be2425c539dd38ef2",
+          "reviewed_at": "2026-12-10T23:14:02.456Z"
+        }
+      ],
+      "history": [
+        {
+          "revision": 1,
+          "sequence": 2,
+          "attempt": 1,
+          "attempts_used": 1,
+          "max_attempts": 3,
+          "attempts_remaining": 2,
+          "thread_id": "thread-690bf83b-0861-4d9c-b9f5-f3da147157bd",
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "medium",
+          "workspace": "/home/santix/Documents/prueba_harness/.git/haku-worktrees/ee-9d948326-1623-49b9-8d6c-9f6e6d288bd3/access-r1-e42987af-6309-4cd8-b46a-b2d916260e2e",
+          "status": "completed",
+          "reasoning_summary": "Centralicé en access.js la validación Bearer [redacted] las reglas de rol, cuenta propia, lectura de transacciones y compensación. El controlador aplica esas reglas antes de invocar el servicio monetario. Pasaron en memoria las cuatro pruebas de aceptación y una comprobación adicional de encabezados inválidos, cuenta propia y ausencia de credenciales en las respuestas.",
+          "feedback": "All acceptance tests passed.",
+          "sat_version": 1,
+          "reserved_sat_version": 1,
+          "sat_result": {
+            "module_id": "access",
+            "sat_version": 1,
+            "status": "passed",
+            "summary": {
+              "total": 3,
+              "passed": 3,
+              "failed": 0
+            },
+            "results": [
+              {
+                "requirement_id": "R-001",
+                "property": "Five immutable identities correspond to the specified owners and opening balances",
+                "status": "passed"
+              },
+              {
+                "requirement_id": "R-018",
+                "property": "Each of the five distinct fixture credentials resolves the correct actor and role",
+                "status": "passed"
+              },
+              {
+                "requirement_id": "R-017",
+                "property": "Missing, invalid, malformed, and duplicate authorizations fail",
+                "status": "passed"
+              }
+            ]
+          },
+          "started_at": "2026-12-10T23:15:21.512Z",
+          "finished_at": "2026-12-10T23:16:14.476Z",
+          "sat_pending": false,
+          "cause": null
+        }
+      ],
+      "revalidations": [],
+      "workspace": "/home/santix/Documents/prueba_harness/.git/haku-worktrees/ee-9d948326-1623-49b9-8d6c-9f6e6d288bd3/access-r1-e42987af-6309-4cd8-b46a-b2d916260e2e",
+      "workspace_base": "daeabdbd3849ac056e61732d98d50d393e904608",
+      "dependency_commits": {
+        "architecture": "daeabdbd3849ac056e61732d98d50d393e904608"
+      },
+      "awaiting_sat": false,
+      "last_tree": "026d96755d54a2856948136ad455afa7308872af",
+      "implementation_commit": "88a574215b2e576276457cda329783230ed5443b",
+      "accepted_tree": "026d96755d54a2856948136ad455afa7308872af"
+    },
+    "ledger": {
+      "status": "completed",
+      "revision": 1,
+      "context_signature": "cc535fc3d46f2c2db11d2e3629b626ef5fa6f465260047c522cecc1c506aa08c",
+      "attempts_used": 1,
+      "max_attempts": 3,
+      "attempts_remaining": 2,
+      "thread_id": "thread-690bf83b-0861-4d9c-b9f5-f3da147157bd",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium",
+      "last_reasoning_summary": "El libro mayor conserva los registros originales y deriva la marca de cancelación y la referencia al original de una única relación de compensaciones. Publica ambos saldos, el nuevo registro, el vínculo y el consecutivo en una sola transición síncrona. Pasaron las cuatro pruebas de aceptación en memoria. También verifiqué ambas clases de compensación, la búsqueda por ID completo y que los rechazos no consumen consecutivos.",
+      "last_feedback": "All acceptance tests passed.",
+      "blocked_by": [],
+      "sat": {
+        "version": 1,
+        "path": "modules/ledger/sat.v1.js",
+        "signature": "b99d9b35bd0ca4a9dfc2572fe6fc1d021fedf550ab4a37e012ad5f2cabbc1de1",
+        "context_signature": "cc535fc3d46f2c2db11d2e3629b626ef5fa6f465260047c522cecc1c506aa08c",
+        "reason": "Reviewed R-002–R-022 against Init, Transfer, Deposit, Withdraw, both Cancel schemas, RejectRequest and the scoped reads.",
+        "status": "passed",
+        "last_result": {
+          "module_id": "ledger",
+          "sat_version": 1,
+          "status": "passed",
+          "summary": {
+            "total": 4,
+            "passed": 4,
+            "failed": 0
+          },
+          "results": [
+            {
+              "requirement_id": "R-002, R-017, R-020, R-021",
+              "property": "Deterministic baseline and authenticated read scope",
+              "status": "passed"
+            },
+            {
+              "requirement_id": "R-003, R-004, R-012–R-016, R-020, R-022",
+              "property": "Exactly one of two full-balance transfers succeeds",
+              "status": "passed"
+            },
+            {
+              "requirement_id": "R-005–R-012, R-014–R-018",
+              "property": "External operations and exactly-once compensation retain both records",
+              "status": "passed"
+            },
+            {
+              "requirement_id": "R-007, R-008, R-012",
+              "property": "A reversal with insufficient funds leaves balances and the original intact",
+              "status": "passed"
+            }
+          ]
+        }
+      },
+      "sat_reviews": [
+        {
+          "version": 1,
+          "signature": "b99d9b35bd0ca4a9dfc2572fe6fc1d021fedf550ab4a37e012ad5f2cabbc1de1",
+          "reason": "Reviewed R-002–R-022 against Init, Transfer, Deposit, Withdraw, both Cancel schemas, RejectRequest and the scoped reads.",
+          "context_signature": "cc535fc3d46f2c2db11d2e3629b626ef5fa6f465260047c522cecc1c506aa08c",
+          "reviewed_at": "2026-12-10T23:14:02.456Z"
+        }
+      ],
+      "history": [
+        {
+          "revision": 1,
+          "sequence": 3,
+          "attempt": 1,
+          "attempts_used": 1,
+          "max_attempts": 3,
+          "attempts_remaining": 2,
+          "thread_id": "thread-690bf83b-0861-4d9c-b9f5-f3da147157bd",
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "medium",
+          "workspace": "/home/santix/Documents/prueba_harness/.git/haku-worktrees/ee-9d948326-1623-49b9-8d6c-9f6e6d288bd3/ledger-r1-d8c8f353-6fbf-4505-9028-7008c0546a31",
+          "status": "completed",
+          "reasoning_summary": "El libro mayor conserva los registros originales y deriva la marca de cancelación y la referencia al original de una única relación de compensaciones. Publica ambos saldos, el nuevo registro, el vínculo y el consecutivo en una sola transición síncrona. Pasaron las cuatro pruebas de aceptación en memoria. También verifiqué ambas clases de compensación, la búsqueda por ID completo y que los rechazos no consumen consecutivos.",
+          "feedback": "All acceptance tests passed.",
+          "sat_version": 1,
+          "reserved_sat_version": 1,
+          "sat_result": {
+            "module_id": "ledger",
+            "sat_version": 1,
+            "status": "passed",
+            "summary": {
+              "total": 4,
+              "passed": 4,
+              "failed": 0
+            },
+            "results": [
+              {
+                "requirement_id": "R-002, R-017, R-020, R-021",
+                "property": "Deterministic baseline and authenticated read scope",
+                "status": "passed"
+              },
+              {
+                "requirement_id": "R-003, R-004, R-012–R-016, R-020, R-022",
+                "property": "Exactly one of two full-balance transfers succeeds",
+                "status": "passed"
+              },
+              {
+                "requirement_id": "R-005–R-012, R-014–R-018",
+                "property": "External operations and exactly-once compensation retain both records",
+                "status": "passed"
+              },
+              {
+                "requirement_id": "R-007, R-008, R-012",
+                "property": "A reversal with insufficient funds leaves balances and the original intact",
+                "status": "passed"
+              }
+            ]
+          },
+          "started_at": "2026-12-10T23:16:14.497Z",
+          "finished_at": "2026-12-10T23:17:22.188Z",
+          "sat_pending": false,
+          "cause": null
+        }
+      ],
+      "revalidations": [],
+      "workspace": "/home/santix/Documents/prueba_harness/.git/haku-worktrees/ee-9d948326-1623-49b9-8d6c-9f6e6d288bd3/ledger-r1-d8c8f353-6fbf-4505-9028-7008c0546a31",
+      "workspace_base": "fc83e53a3294e041d8056eeed1d8c1c3bae64232",
+      "dependency_commits": {
+        "architecture": "daeabdbd3849ac056e61732d98d50d393e904608",
+        "access": "88a574215b2e576276457cda329783230ed5443b"
+      },
+      "awaiting_sat": false,
+      "last_tree": "ec5a14ce47f8abceadaf112d6c2e1b58f6798046",
+      "implementation_commit": "08a6217dd7e9a523a93cc041c6c18ec6acd1a757",
+      "accepted_tree": "ec5a14ce47f8abceadaf112d6c2e1b58f6798046"
+    }
+  },
+  "threads": {
+    "mono": {
+      "id": "thread-690bf83b-0861-4d9c-b9f5-f3da147157bd",
+      "session": "01a2623c-35b9-7463-aba3-013ec9c3e206",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  },
+  "retired_tasks": [],
+  "last_completion": {
+    "module_id": "ledger",
+    "status": "completed",
+    "attempts_used": 1,
+    "attempts_remaining": 2,
+    "thread_id": "thread-690bf83b-0861-4d9c-b9f5-f3da147157bd",
+    "last_feedback": "All acceptance tests passed.",
+    "finished_at": "2026-12-10T23:17:22.188Z"
+  }
+}

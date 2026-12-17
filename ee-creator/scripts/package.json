@@ -1,0 +1,11 @@
+{
+    "name": "ee-creator",
+    "version": "1.0.0",
+    "main": "main.js",
+    "dependencies": {
+        "@openai/codex-sdk": "^0.175.0"
+    },
+    "bin": {
+        "Haku": "./main.js"
+    }
+}

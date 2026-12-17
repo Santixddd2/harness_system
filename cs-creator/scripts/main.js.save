@@ -1,0 +1,38 @@
+const { prepareRun, getCompilation } = require("./workspace");
+
+const help = `Usage:
+  HakuCs -run "/path/to/requirements"         Prepare a CS-Creator agent handoff (JSON)
+  HakuCs -getCompile "/path/to/requirements"  Print the absolute compilation path
+  HakuCs --help
+
+Use a Markdown file or a directory with exactly one Markdown file.
+Exit codes: 0 success, 1 error, 2 agent handoff required.`;
+
+function main(args = process.argv.slice(2)) {
+  if (args.length === 1 && ["--help", "-h"].includes(args[0])) {
+    console.log(help);
+    return;
+  }
+  const [command, route] = args;
+  const isRun = command === "-run";
+  const isDebug = command === "-debug"
+  try {
+    if (args.length !== 2 || !route?.trim() || (!isRun && command !== "-getCompile")) {
+      throw new Error('Expected a command and a requirements path. See HakuCs --help.');
+    }
+    if (isRun) {
+      console.log(JSON.stringify(prepareRun(route), null, 2));
+      process.exitCode = 2;
+    } else {
+      console.log(getCompilation(route));
+    }
+  } catch (error) {
+    const result = { ok: false, status: "error", error: error.diagnostic?.message ?? error.message };
+    if (isRun) console.log(JSON.stringify(result, null, 2));
+    else console.error(`HakuCs: ${result.error}`);
+    process.exitCode = 1;
+  }
+}
+
+if (require.main === module) main();
+module.exports = main;

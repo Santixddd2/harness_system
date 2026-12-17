@@ -1,0 +1,22 @@
+{
+
+    "general_configurations":{
+
+        "threads": {
+            "max_tries": 3,
+            "mode": "monothread",
+            "max_concurrency": 2,
+            "provider": "openai",
+            "model": null,
+            "reasoning_effort": "medium",
+            "timeout_ms": 300000
+        }
+    },
+
+    "permissions":{
+
+    },
+    "permissons_per_rol":{
+        
+    }
+}

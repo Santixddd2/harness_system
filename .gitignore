@@ -1,0 +1,16 @@
+# Dependencias
+node_modules/
+
+# Credenciales
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+
+# Artefactos de cobertura
+coverage/

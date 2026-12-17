@@ -1,0 +1,26 @@
+% cs: policy allowlisted
+% cs: cycles deny
+% cs: allow access -> architecture
+% cs: allow ledger -> architecture
+% cs: allow ledger -> access
+% cs: interaction ledger -> access Accepted ledger operations include the authenticated principal.
+\begin{zed}
+LAYER ::= controller | service | model
+\end{zed}
+
+\begin{zed}
+COMPONENT ::= accessComponent | ledgerComponent
+\end{zed}
+
+\begin{zed}
+RESULT ::= success | rejection
+\end{zed}
+
+\begin{axdef}
+layers : COMPONENT \fun \power LAYER \\
+calls : LAYER \rel LAYER
+\where
+layers~accessComponent = \{controller, service\} \\
+layers~ledgerComponent = \{controller, service, model\} \\
+calls \subseteq \{(controller, service), (service, model)\}
+\end{axdef}

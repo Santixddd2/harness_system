@@ -1,0 +1,1103 @@
+{
+  "harness_route": "/home/santix/Documents/requirements/EGT-casino-integrated-CS",
+  "signatures": {
+    "algorithm": "sha256",
+    "harness": "663bb7e5372b808507ba936e2f9678e58053e424fd05a93ce568dffa25effe81",
+    "graph": "607b9d94f16082a8ae721b27dd285e49d7fd6eec7f926d4edc7ac1fe5cd8af27",
+    "modules": {
+      "architecture": {
+        "specification": "a73661049fa2d616b79783b35f4bf2f78d320e49ad8e12bf9b700a7954d61a4a",
+        "context": "7c74dd2cfda91140604c0976b3749cb4ec1ad61b66e534cd216f7c814fec0f19",
+        "sat_version": 2,
+        "sat_signature": "164c1c411a169f9615a596552ed0c893338ca3a67ac682900a3ce668e949e965"
+      },
+      "audit": {
+        "specification": "763d70249bd37c8a01397fbc2161c60caeeb76142498b01892dc3e16c98535a2",
+        "context": "f43f105ff4709e58c9ad0d535fe53a5b99b763dcdf1371c57d19de11618f0d50",
+        "sat_version": 1,
+        "sat_signature": "ac5139bb3b57a4ca28ddeb1766a650db48c9e90126075763886b523112ce59a0"
+      },
+      "awards": {
+        "specification": "72eb964e52148d84df07f6cff8f5d666c0322ae3a3323113280869a8d440af9b",
+        "context": "f76e86cb3925a23c42057677dca61466708da2976060f78a42617ceffd59535a",
+        "sat_version": 1,
+        "sat_signature": "ea92592caabf53b7f89ab07cc9f0e818042ca242cf96aa7ff9cca5fbf232d576"
+      },
+      "campaigns": {
+        "specification": "6fcf622db838b899e85c787706b8465c9c167cc27907c0d4d73b5c74c11b8942",
+        "context": "dbee2c67b8b178252fcdbbfa9435716231ae74a0634bdb567fc7a716e66db434",
+        "sat_version": 1,
+        "sat_signature": "91684b6c92b1a67808c3627fbf46bae29248bc78b17daac9932ea4e15008b701"
+      },
+      "catalog": {
+        "specification": "9422e2c123914974a51dffa715688f773439d37643014dcca029f95ce6c66c08",
+        "context": "01f8726d36c2f038b214cd79a3dce86543e27bb33425a9772227b91ad514fb45",
+        "sat_version": 1,
+        "sat_signature": "7cb91a2eb7febf4169e2336399252319c2ad4a3727cd6f9de7e80e8460644cc0"
+      },
+      "ledger": {
+        "specification": "9dd153e5681d04cae5d1c5f38a40c56bbd38588781750172636bd4cf7ed12a08",
+        "context": "957a81bb3aca23aab85fbc8b5c949d2e237b808512d1304f453b95a4f8b3a5a0",
+        "sat_version": 1,
+        "sat_signature": "893fe092315897a5d52f26f287689de38acc4a2e7d75758ba668d42e2736a1f9"
+      },
+      "reporting": {
+        "specification": "ed9f463311e9b1e29082d96556bc96764ff4cff4e5702e9050c10f68ddbbd671",
+        "context": "756e8f06ea284117287288a5f7608bf291a1518e868d3b1939bfc1c8ecd1d5c5",
+        "sat_version": 1,
+        "sat_signature": "8f5f25c61a0ba6ba8e44eb79c530a5c4643f6452eb3a2d8ce0d682d797f0ff80"
+      },
+      "reports": {
+        "specification": "8c298629872e6f983887285247aa6d4d72adb10bba1497f15a5e27b81e195495",
+        "context": "d9f2e11d32d4870508050083a99b6fbe78b0070929c5f60fd40c2f2b401db35c",
+        "sat_version": 1,
+        "sat_signature": "264c44e15bf6807c72d7013d37370fffedd6725aedb769adbc5a68384ce160f7"
+      },
+      "security": {
+        "specification": "5f4eed78692cd8aed9371f6decf733ca4f0b8f0585806cb9e494f20f2d0c401a",
+        "context": "0294d3970c6273d1cfc8ea30ac15d1b2d09d1187be27033fb1201f0d5ab31ef4",
+        "sat_version": 1,
+        "sat_signature": "68f59d9ac1d0d4359daee3d5a562867e2ec02db72932fff63eba8400fd9134df"
+      },
+      "tournaments": {
+        "specification": "3e3bb8aa4d1075515aa62eb71f0213e062a8be84b5137c56c031a4d8a38eb12f",
+        "context": "c158a949b7a8bad0d3bf92f343c42b4cf2179e5d054ba97089fce21eb0e57f06",
+        "sat_version": 1,
+        "sat_signature": "1c9fbb2417b57fa8b0dfcc45384a135674c5bd413f99c0c8103a56a900fcf568"
+      },
+      "wallet": {
+        "specification": "8a925dd7c8104e589021e4e9c2f4877896e3c6d8d8497db0b4f9cd097fd5b0d7",
+        "context": "056bd390ac495130b0a181245d8426c407a9ea29ee39dd628bec4bd5a4c60114",
+        "sat_version": 1,
+        "sat_signature": "652a0c660fbe6128021bb9f459818fb0c123feb37eb6e54df4d4b91f75acf431"
+      }
+    }
+  },
+  "schema_version": 1,
+  "execution_id": "ee-88c6ec89-8b79-479c-aa05-b470b16c7220",
+  "repository": "/home/santix/Documents/masterbets/EGT-casino",
+  "base_commit": "099f1f9672b93149ef8f5d30f648a8f40b418870",
+  "mode": "monothread",
+  "status": "partial",
+  "current_tasks": [],
+  "sequence": 13,
+  "tasks": {
+    "architecture": {
+      "status": "completed",
+      "revision": 2,
+      "context_signature": "7c74dd2cfda91140604c0976b3749cb4ec1ad61b66e534cd216f7c814fec0f19",
+      "attempts_used": 3,
+      "max_attempts": 3,
+      "attempts_remaining": 0,
+      "thread_id": "thread-cd81c688-19c1-4fb4-880d-19bfdb668b60",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium",
+      "last_reasoning_summary": "Corregí el arranque de la ruta de salud y mantuve la carga de la base de datos en Api antes de inicializar los servicios. La revisión estática confirmó que las migraciones versionadas cubren exactamente las 17 tablas propias de EGT, conservan las tres claves foráneas observadas y permiten los valores nulos que usan los registros de premios de campaña e ítem. git diff --check pasó.",
+      "last_feedback": "All acceptance tests passed.",
+      "blocked_by": [],
+      "sat": {
+        "version": 2,
+        "path": "architecture/sat.v2.js",
+        "signature": "164c1c411a169f9615a596552ed0c893338ca3a67ac682900a3ce668e949e965",
+        "context_signature": "7c74dd2cfda91140604c0976b3749cb4ec1ad61b66e534cd216f7c814fec0f19",
+        "reason": "Corrected review after EE implementation. The architecture SAT validates SQL generated inside the candidate worktree, which is later transferred to the requested external directory.",
+        "status": "passed",
+        "last_result": {
+          "module_id": "architecture",
+          "sat_version": 2,
+          "status": "passed",
+          "summary": {
+            "total": 3,
+            "passed": 3,
+            "failed": 0
+          },
+          "results": [
+            {
+              "requirement_id": "INT-R-003",
+              "property": "Integrated CodeIgniter controller is present",
+              "actual": "present",
+              "status": "passed"
+            },
+            {
+              "requirement_id": "INT-R-005",
+              "property": "Generated SQL has a schema script in the candidate worktree",
+              "actual": "present",
+              "status": "passed"
+            },
+            {
+              "requirement_id": "INT-R-009",
+              "property": "Generated SQL has a records and awards migration",
+              "actual": "present",
+              "status": "passed"
+            }
+          ]
+        }
+      },
+      "sat_reviews": [
+        {
+          "version": 1,
+          "signature": "f54cf20978f84c9a90e933213e8bf45e0494228e09a7e48078e9b207b7a430f2",
+          "reason": "Reviewed INT-R-001 through INT-R-012 against the integrated architecture and CodeIgniter scaffold boundary.",
+          "context_signature": "7c74dd2cfda91140604c0976b3749cb4ec1ad61b66e534cd216f7c814fec0f19",
+          "reviewed_at": "2026-12-11T17:37:33.403Z"
+        },
+        {
+          "version": 2,
+          "signature": "164c1c411a169f9615a596552ed0c893338ca3a67ac682900a3ce668e949e965",
+          "reason": "Corrected review after EE implementation. The architecture SAT validates SQL generated inside the candidate worktree, which is later transferred to the requested external directory.",
+          "context_signature": "7c74dd2cfda91140604c0976b3749cb4ec1ad61b66e534cd216f7c814fec0f19",
+          "reviewed_at": "2026-12-11T17:41:55.462Z"
+        }
+      ],
+      "history": [
+        {
+          "revision": 2,
+          "sequence": 1,
+          "attempt": 1,
+          "attempts_used": 1,
+          "max_attempts": 3,
+          "attempts_remaining": 2,
+          "thread_id": "thread-9f677896-79bc-41c9-9027-bcd985dbe1a9",
+          "provider": "openai",
+          "model": "gpt-5",
+          "reasoning_effort": "medium",
+          "workspace": "/home/santix/Documents/masterbets/EGT-casino/.git/haku-worktrees/ee-88c6ec89-8b79-479c-aa05-b470b16c7220/architecture-r2-f87f0e26-5005-4d71-962d-42fac7bad384",
+          "status": "failed",
+          "reasoning_summary": null,
+          "feedback": "implementation infrastructure: Codex Exec exited with code 1: WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)\n2026-12-11T17:37:33.790905Z  WARN codex_state::runtime: failed to open memories db at /home/santix/.codex/memories_1.sqlite: failed to open memories DB at /home/santix/.codex/memories_1.sqlite: error returned from database: (code: 14) unable to open database file\n2026-12-11T17:37:33.793197Z  WARN codex_rollout::state_db: failed to initialize state runtime: failed to initialize state runtime at /home/santix/.codex: failed to open memories DB at /home/santix/.codex/memories_1.sqlite: error returned from database: (code: 14) unable to open database file: error returned from database: (code: 14) unable to open database file: (code: 14) unable to open database file\nReading prompt from stdin...\nError: failed to initialize in-process app-server client: Read-only file system (os error 30)\n",
+          "sat_version": 1,
+          "reserved_sat_version": 1,
+          "sat_result": null,
+          "started_at": "2026-12-11T17:37:33.432Z",
+          "finished_at": "2026-12-11T17:37:33.857Z",
+          "incidents": [
+            {
+              "phase": "implementation",
+              "feedback": "implementation infrastructure: Codex Exec exited with code 1: WARNING: proceeding, even though we could not create PATH aliases: Read-only file system (os error 30)\n2026-12-11T17:37:33.790905Z  WARN codex_state::runtime: failed to open memories db at /home/santix/.codex/memories_1.sqlite: failed to open memories DB at /home/santix/.codex/memories_1.sqlite: error returned from database: (code: 14) unable to open database file\n2026-12-11T17:37:33.793197Z  WARN codex_rollout::state_db: failed to initialize state runtime: failed to initialize state runtime at /home/santix/.codex: failed to open memories DB at /home/santix/.codex/memories_1.sqlite: error returned from database: (code: 14) unable to open database file: error returned from database: (code: 14) unable to open database file: (code: 14) unable to open database file\nReading prompt from stdin...\nError: failed to initialize in-process app-server client: Read-only file system (os error 30)\n",
+              "sat_version": 1,
+              "at": "2026-12-11T17:37:33.857Z"
+            }
+          ],
+          "cause": "implementation_infrastructure"
+        },
+        {
+          "revision": 2,
+          "sequence": 2,
+          "attempt": 2,
+          "attempts_used": 2,
+          "max_attempts": 3,
+          "attempts_remaining": 1,
+          "thread_id": "thread-39527bfc-8efe-401a-ab62-791288c048de",
+          "provider": "openai",
+          "model": "gpt-5",
+          "reasoning_effort": "medium",
+          "workspace": "/home/santix/Documents/masterbets/EGT-casino/.git/haku-worktrees/ee-88c6ec89-8b79-479c-aa05-b470b16c7220/architecture-r2-f87f0e26-5005-4d71-962d-42fac7bad384",
+          "status": "failed",
+          "reasoning_summary": null,
+          "feedback": "implementation infrastructure: The 'gpt-5' model is not supported when using Codex with a ChatGPT account.",
+          "sat_version": 1,
+          "reserved_sat_version": 1,
+          "sat_result": null,
+          "started_at": "2026-12-11T17:37:49.562Z",
+          "finished_at": "2026-12-11T17:37:53.333Z",
+          "incidents": [
+            {
+              "phase": "implementation",
+              "feedback": "implementation infrastructure: The 'gpt-5' model is not supported when using Codex with a ChatGPT account.",
+              "sat_version": 1,
+              "at": "2026-12-11T17:37:53.333Z"
+            }
+          ],
+          "cause": "implementation_infrastructure"
+        },
+        {
+          "revision": 2,
+          "sequence": 3,
+          "attempt": 3,
+          "attempts_used": 3,
+          "max_attempts": 3,
+          "attempts_remaining": 0,
+          "thread_id": "thread-cd81c688-19c1-4fb4-880d-19bfdb668b60",
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "medium",
+          "workspace": "/home/santix/Documents/masterbets/EGT-casino/.git/haku-worktrees/ee-88c6ec89-8b79-479c-aa05-b470b16c7220/architecture-r2-f87f0e26-5005-4d71-962d-42fac7bad384",
+          "status": "failed",
+          "reasoning_summary": "Corregí el arranque de la ruta de salud y mantuve la carga de la base de datos en Api antes de inicializar los servicios. La revisión estática confirmó que las migraciones versionadas cubren exactamente las 17 tablas propias de EGT, conservan las tres claves foráneas observadas y permiten los valores nulos que usan los registros de premios de campaña e ítem. git diff --check pasó.",
+          "feedback": "Los cambios quedaron en el worktree y las migraciones quedaron en sql/. El sandbox impidió escribirlas en el directorio externo exigido, archivos_desarrollo/scripts_sql/. Quedó pendiente la verificación en ejecución con PHP y un servidor MySQL.",
+          "sat_version": 1,
+          "reserved_sat_version": 1,
+          "sat_result": null,
+          "started_at": "2026-12-11T17:38:11.695Z",
+          "finished_at": "2026-12-11T17:40:38.918Z",
+          "cause": "implementation"
+        }
+      ],
+      "revalidations": [
+        {
+          "status": "completed",
+          "feedback": "All acceptance tests passed.",
+          "sat_version": 2,
+          "sat_result": {
+            "module_id": "architecture",
+            "sat_version": 2,
+            "status": "passed",
+            "summary": {
+              "total": 3,
+              "passed": 3,
+              "failed": 0
+            },
+            "results": [
+              {
+                "requirement_id": "INT-R-003",
+                "property": "Integrated CodeIgniter controller is present",
+                "actual": "present",
+                "status": "passed"
+              },
+              {
+                "requirement_id": "INT-R-005",
+                "property": "Generated SQL has a schema script in the candidate worktree",
+                "actual": "present",
+                "status": "passed"
+              },
+              {
+                "requirement_id": "INT-R-009",
+                "property": "Generated SQL has a records and awards migration",
+                "actual": "present",
+                "status": "passed"
+              }
+            ]
+          },
+          "finished_at": "2026-12-11T17:41:55.513Z",
+          "revision": 2
+        }
+      ],
+      "workspace": "/home/santix/Documents/masterbets/EGT-casino/.git/haku-worktrees/ee-88c6ec89-8b79-479c-aa05-b470b16c7220/architecture-r2-f87f0e26-5005-4d71-962d-42fac7bad384",
+      "workspace_base": "099f1f9672b93149ef8f5d30f648a8f40b418870",
+      "dependency_commits": {},
+      "last_tree": "c138fe643b8784c8e73b9c96d4a122e361853230",
+      "implementation_commit": "4eedd514826b026a3f1c9bcb43c8179239e06804",
+      "awaiting_sat": false,
+      "accepted_tree": "c138fe643b8784c8e73b9c96d4a122e361853230"
+    },
+    "audit": {
+      "status": "completed",
+      "revision": 2,
+      "context_signature": "f43f105ff4709e58c9ad0d535fe53a5b99b763dcdf1371c57d19de11618f0d50",
+      "attempts_used": 1,
+      "max_attempts": 3,
+      "attempts_remaining": 2,
+      "thread_id": "thread-cd81c688-19c1-4fb4-880d-19bfdb668b60",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium",
+      "last_reasoning_summary": "Los eventos de auditoría devuelven el identificador autoincremental de la inserción. Se registran los resultados de premios y campañas, y las respuestas públicas se filtran antes de firmarse o transmitirse. Se conservan el código de defensa y el token de lanzamiento en las respuestas previstas por el protocolo. Pasaron siete casos sintéticos de detección de credenciales y git diff --check.",
+      "last_feedback": "All acceptance tests passed.",
+      "blocked_by": [],
+      "sat": {
+        "version": 1,
+        "path": "modules/audit/sat.v1.js",
+        "signature": "ac5139bb3b57a4ca28ddeb1766a650db48c9e90126075763886b523112ce59a0",
+        "context_signature": "f43f105ff4709e58c9ad0d535fe53a5b99b763dcdf1371c57d19de11618f0d50",
+        "reason": "Reviewed R-012, R-018, R-019 and INT-R-010 against the audit module and public-response safety contract.",
+        "status": "passed",
+        "last_result": {
+          "module_id": "audit",
+          "sat_version": 1,
+          "status": "passed",
+          "summary": {
+            "total": 3,
+            "passed": 3,
+            "failed": 0
+          },
+          "results": [
+            {
+              "requirement_id": "R-018",
+              "property": "Audit model is present",
+              "actual": "present",
+              "status": "passed"
+            },
+            {
+              "requirement_id": "INT-R-010",
+              "property": "No credentials are required by the audit candidate",
+              "actual": "present",
+              "status": "passed"
+            },
+            {
+              "requirement_id": "R-020",
+              "property": "CodeIgniter application logging boundary exists",
+              "actual": "present",
+              "status": "passed"
+            }
+          ]
+        }
+      },
+      "sat_reviews": [
+        {
+          "version": 1,
+          "signature": "ac5139bb3b57a4ca28ddeb1766a650db48c9e90126075763886b523112ce59a0",
+          "reason": "Reviewed R-012, R-018, R-019 and INT-R-010 against the audit module and public-response safety contract.",
+          "context_signature": "f43f105ff4709e58c9ad0d535fe53a5b99b763dcdf1371c57d19de11618f0d50",
+          "reviewed_at": "2026-12-11T17:37:33.406Z"
+        }
+      ],
+      "history": [
+        {
+          "revision": 2,
+          "sequence": 4,
+          "attempt": 1,
+          "attempts_used": 1,
+          "max_attempts": 3,
+          "attempts_remaining": 2,
+          "thread_id": "thread-cd81c688-19c1-4fb4-880d-19bfdb668b60",
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "medium",
+          "workspace": "/home/santix/Documents/masterbets/EGT-casino/.git/haku-worktrees/ee-88c6ec89-8b79-479c-aa05-b470b16c7220/audit-r2-2a20b752-c0df-417a-ad5d-c3253aa0c8f1",
+          "status": "completed",
+          "reasoning_summary": "Los eventos de auditoría devuelven el identificador autoincremental de la inserción. Se registran los resultados de premios y campañas, y las respuestas públicas se filtran antes de firmarse o transmitirse. Se conservan el código de defensa y el token de lanzamiento en las respuestas previstas por el protocolo. Pasaron siete casos sintéticos de detección de credenciales y git diff --check.",
+          "feedback": "All acceptance tests passed.",
+          "sat_version": 1,
+          "reserved_sat_version": 1,
+          "sat_result": {
+            "module_id": "audit",
+            "sat_version": 1,
+            "status": "passed",
+            "summary": {
+              "total": 3,
+              "passed": 3,
+              "failed": 0
+            },
+            "results": [
+              {
+                "requirement_id": "R-018",
+                "property": "Audit model is present",
+                "actual": "present",
+                "status": "passed"
+              },
+              {
+                "requirement_id": "INT-R-010",
+                "property": "No credentials are required by the audit candidate",
+                "actual": "present",
+                "status": "passed"
+              },
+              {
+                "requirement_id": "R-020",
+                "property": "CodeIgniter application logging boundary exists",
+                "actual": "present",
+                "status": "passed"
+              }
+            ]
+          },
+          "started_at": "2026-12-11T17:41:55.555Z",
+          "finished_at": "2026-12-11T17:46:35.975Z",
+          "sat_pending": false,
+          "cause": null
+        }
+      ],
+      "revalidations": [],
+      "workspace": "/home/santix/Documents/masterbets/EGT-casino/.git/haku-worktrees/ee-88c6ec89-8b79-479c-aa05-b470b16c7220/audit-r2-2a20b752-c0df-417a-ad5d-c3253aa0c8f1",
+      "workspace_base": "4eedd514826b026a3f1c9bcb43c8179239e06804",
+      "dependency_commits": {
+        "architecture": "4eedd514826b026a3f1c9bcb43c8179239e06804"
+      },
+      "awaiting_sat": false,
+      "last_tree": "90b7b22b7e6a9fde3e683a7421fa7626649dcde6",
+      "implementation_commit": "bfa3f25897cf9a0974deb6113ac17260e3629ff9",
+      "accepted_tree": "90b7b22b7e6a9fde3e683a7421fa7626649dcde6"
+    },
+    "awards": {
+      "status": "completed",
+      "revision": 2,
+      "context_signature": "f76e86cb3925a23c42057677dca61466708da2976060f78a42617ceffd59535a",
+      "attempts_used": 1,
+      "max_attempts": 3,
+      "attempts_remaining": 2,
+      "thread_id": "thread-cd81c688-19c1-4fb4-880d-19bfdb668b60",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium",
+      "last_reasoning_summary": "Los tres flujos de premios comprueban `requestId` y `awardId` antes de mutar datos. Un bloqueo MySQL por `awardId` cubre la transacción y evita que dos solicitudes acrediten el mismo premio. Los reintentos de creación de campañas verifican los datos y las relaciones persistidas antes de devolver éxito. Pasaron cinco casos de identidad en SQLite y `git diff --check`.",
+      "last_feedback": "All acceptance tests passed.",
+      "blocked_by": [],
+      "sat": {
+        "version": 1,
+        "path": "modules/awards/sat.v1.js",
+        "signature": "ea92592caabf53b7f89ab07cc9f0e818042ca242cf96aa7ff9cca5fbf232d576",
+        "context_signature": "f76e86cb3925a23c42057677dca61466708da2976060f78a42617ceffd59535a",
+        "reason": "Reviewed R-014 to R-016 and DB-R-008 against award idempotency, campaigns and the EGT award model boundary.",
+        "status": "passed",
+        "last_result": {
+          "module_id": "awards",
+          "sat_version": 1,
+          "status": "passed",
+          "summary": {
+            "total": 3,
+            "passed": 3,
+            "failed": 0
+          },
+          "results": [
+            {
+              "requirement_id": "R-014",
+              "property": "Money award model exists",
+              "actual": "present",
+              "status": "passed"
+            },
+            {
+              "requirement_id": "R-016",
+              "property": "Campaign model exists",
+              "actual": "present",
+              "status": "passed"
+            },
+            {
+              "requirement_id": "DB-R-008",
+              "property": "Award DTO or service boundary exists",
+              "actual": "present",
+              "status": "passed"
+            }
+          ]
+        }
+      },
+      "sat_reviews": [
+        {
+          "version": 1,
+          "signature": "ea92592caabf53b7f89ab07cc9f0e818042ca242cf96aa7ff9cca5fbf232d576",
+          "reason": "Reviewed R-014 to R-016 and DB-R-008 against award idempotency, campaigns and the EGT award model boundary.",
+          "context_signature": "f76e86cb3925a23c42057677dca61466708da2976060f78a42617ceffd59535a",
+          "reviewed_at": "2026-12-11T17:37:33.406Z"
+        }
+      ],
+      "history": [
+        {
+          "revision": 2,
+          "sequence": 5,
+          "attempt": 1,
+          "attempts_used": 1,
+          "max_attempts": 3,
+          "attempts_remaining": 2,
+          "thread_id": "thread-cd81c688-19c1-4fb4-880d-19bfdb668b60",
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "medium",
+          "workspace": "/home/santix/Documents/masterbets/EGT-casino/.git/haku-worktrees/ee-88c6ec89-8b79-479c-aa05-b470b16c7220/awards-r2-359d642f-a2f1-4b42-a8e2-47cedebb39cf",
+          "status": "completed",
+          "reasoning_summary": "Los tres flujos de premios comprueban `requestId` y `awardId` antes de mutar datos. Un bloqueo MySQL por `awardId` cubre la transacción y evita que dos solicitudes acrediten el mismo premio. Los reintentos de creación de campañas verifican los datos y las relaciones persistidas antes de devolver éxito. Pasaron cinco casos de identidad en SQLite y `git diff --check`.",
+          "feedback": "All acceptance tests passed.",
+          "sat_version": 1,
+          "reserved_sat_version": 1,
+          "sat_result": {
+            "module_id": "awards",
+            "sat_version": 1,
+            "status": "passed",
+            "summary": {
+              "total": 3,
+              "passed": 3,
+              "failed": 0
+            },
+            "results": [
+              {
+                "requirement_id": "R-014",
+                "property": "Money award model exists",
+                "actual": "present",
+                "status": "passed"
+              },
+              {
+                "requirement_id": "R-016",
+                "property": "Campaign model exists",
+                "actual": "present",
+                "status": "passed"
+              },
+              {
+                "requirement_id": "DB-R-008",
+                "property": "Award DTO or service boundary exists",
+                "actual": "present",
+                "status": "passed"
+              }
+            ]
+          },
+          "started_at": "2026-12-11T17:46:36.026Z",
+          "finished_at": "2026-12-11T17:49:40.126Z",
+          "sat_pending": false,
+          "cause": null
+        }
+      ],
+      "revalidations": [],
+      "workspace": "/home/santix/Documents/masterbets/EGT-casino/.git/haku-worktrees/ee-88c6ec89-8b79-479c-aa05-b470b16c7220/awards-r2-359d642f-a2f1-4b42-a8e2-47cedebb39cf",
+      "workspace_base": "bbec76557302627d2f957e92288545fe1d994268",
+      "dependency_commits": {
+        "architecture": "4eedd514826b026a3f1c9bcb43c8179239e06804"
+      },
+      "awaiting_sat": false,
+      "last_tree": "eb713af53fd3c55fa225f0bb5c32eea23911a037",
+      "implementation_commit": "34dc5647e85ff5a6e1c74b789f57d749ed3d81a1",
+      "accepted_tree": "eb713af53fd3c55fa225f0bb5c32eea23911a037"
+    },
+    "campaigns": {
+      "status": "failed",
+      "revision": 2,
+      "context_signature": "dbee2c67b8b178252fcdbbfa9435716231ae74a0634bdb567fc7a716e66db434",
+      "attempts_used": 3,
+      "max_attempts": 3,
+      "attempts_remaining": 0,
+      "thread_id": "thread-cd81c688-19c1-4fb4-880d-19bfdb668b60",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium",
+      "last_reasoning_summary": "El worktree conserva el DDL de las cuatro tablas y sus claves únicas. Los vínculos repetidos de juegos y jugadores son idempotentes, y las apuestas actualizan el monto de la pareja campaña-moneda. git diff HEAD --check pasó.",
+      "last_feedback": "El DDL está en sql/egt_integrated_schema.sql dentro del worktree. La ruta externa exigida sigue fuera del área de escritura del sandbox y el archivo continúa ausente allí. La ejecución con PHP y MySQL sigue pendiente.",
+      "blocked_by": [],
+      "sat": {
+        "version": 1,
+        "path": "modules/campaigns/sat.v1.js",
+        "signature": "91684b6c92b1a67808c3627fbf46bae29248bc78b17daac9932ea4e15008b701",
+        "context_signature": "dbee2c67b8b178252fcdbbfa9435716231ae74a0634bdb567fc7a716e66db434",
+        "reason": "Reviewed DB-R-009 to DB-R-011 and INT-R-005 against campaign ownership and the required SQL output artifact.",
+        "status": "pending",
+        "last_result": null
+      },
+      "sat_reviews": [
+        {
+          "version": 1,
+          "signature": "91684b6c92b1a67808c3627fbf46bae29248bc78b17daac9932ea4e15008b701",
+          "reason": "Reviewed DB-R-009 to DB-R-011 and INT-R-005 against campaign ownership and the required SQL output artifact.",
+          "context_signature": "dbee2c67b8b178252fcdbbfa9435716231ae74a0634bdb567fc7a716e66db434",
+          "reviewed_at": "2026-12-11T17:37:33.407Z"
+        }
+      ],
+      "history": [
+        {
+          "revision": 2,
+          "sequence": 6,
+          "attempt": 1,
+          "attempts_used": 1,
+          "max_attempts": 3,
+          "attempts_remaining": 2,
+          "thread_id": "thread-cd81c688-19c1-4fb4-880d-19bfdb668b60",
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "medium",
+          "workspace": "/home/santix/Documents/masterbets/EGT-casino/.git/haku-worktrees/ee-88c6ec89-8b79-479c-aa05-b470b16c7220/campaigns-r2-36f04c48-d042-4e46-b038-e43d8d304bf1",
+          "status": "failed",
+          "reasoning_summary": "Adjuntar de nuevo un juego o un jugador conserva el vínculo existente. Adjuntar una apuesta actualiza el monto de la misma pareja campaña-moneda. Verifiqué las cuatro definiciones DDL contra el esquema base y las tres escrituras con operaciones equivalentes en SQLite. git diff --check pasó.",
+          "feedback": "Los cambios quedaron en el worktree, con el DDL en sql/egt_integrated_schema.sql. El sandbox impidió escribirlo en la ruta externa exigida. Quedó pendiente la verificación en PHP y MySQL.",
+          "sat_version": 1,
+          "reserved_sat_version": 1,
+          "sat_result": null,
+          "started_at": "2026-12-11T17:49:40.174Z",
+          "finished_at": "2026-12-11T17:50:53.731Z",
+          "cause": "implementation"
+        },
+        {
+          "revision": 2,
+          "sequence": 7,
+          "attempt": 2,
+          "attempts_used": 2,
+          "max_attempts": 3,
+          "attempts_remaining": 1,
+          "thread_id": "thread-cd81c688-19c1-4fb4-880d-19bfdb668b60",
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "medium",
+          "workspace": "/home/santix/Documents/masterbets/EGT-casino/.git/haku-worktrees/ee-88c6ec89-8b79-479c-aa05-b470b16c7220/campaigns-r2-36f04c48-d042-4e46-b038-e43d8d304bf1",
+          "status": "failed",
+          "reasoning_summary": "Verifiqué que el worktree conserva el DDL de las cuatro tablas y las claves compuestas. Las pruebas equivalentes en SQLite confirmaron que repetir un vínculo de juego o jugador conserva una sola fila y que cambiar una apuesta actualiza el monto de esa campaña y moneda. git diff HEAD --check pasó.",
+          "feedback": "El DDL sigue disponible en sql/egt_integrated_schema.sql dentro del worktree. La ruta externa exigida sigue fuera del área de escritura del sandbox. Quedó pendiente la ejecución con PHP y MySQL.",
+          "sat_version": 1,
+          "reserved_sat_version": 1,
+          "sat_result": null,
+          "started_at": "2026-12-11T17:50:53.737Z",
+          "finished_at": "2026-12-11T17:51:32.182Z",
+          "cause": "implementation"
+        },
+        {
+          "revision": 2,
+          "sequence": 8,
+          "attempt": 3,
+          "attempts_used": 3,
+          "max_attempts": 3,
+          "attempts_remaining": 0,
+          "thread_id": "thread-cd81c688-19c1-4fb4-880d-19bfdb668b60",
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "medium",
+          "workspace": "/home/santix/Documents/masterbets/EGT-casino/.git/haku-worktrees/ee-88c6ec89-8b79-479c-aa05-b470b16c7220/campaigns-r2-36f04c48-d042-4e46-b038-e43d8d304bf1",
+          "status": "failed",
+          "reasoning_summary": "El worktree conserva el DDL de las cuatro tablas y sus claves únicas. Los vínculos repetidos de juegos y jugadores son idempotentes, y las apuestas actualizan el monto de la pareja campaña-moneda. git diff HEAD --check pasó.",
+          "feedback": "El DDL está en sql/egt_integrated_schema.sql dentro del worktree. La ruta externa exigida sigue fuera del área de escritura del sandbox y el archivo continúa ausente allí. La ejecución con PHP y MySQL sigue pendiente.",
+          "sat_version": 1,
+          "reserved_sat_version": 1,
+          "sat_result": null,
+          "started_at": "2026-12-11T17:51:32.187Z",
+          "finished_at": "2026-12-11T17:51:50.085Z",
+          "cause": "implementation"
+        }
+      ],
+      "revalidations": [],
+      "workspace": "/home/santix/Documents/masterbets/EGT-casino/.git/haku-worktrees/ee-88c6ec89-8b79-479c-aa05-b470b16c7220/campaigns-r2-36f04c48-d042-4e46-b038-e43d8d304bf1",
+      "workspace_base": "54fc6cbe79711ce9bc0960b953c3eff83b79d274",
+      "dependency_commits": {
+        "architecture": "4eedd514826b026a3f1c9bcb43c8179239e06804"
+      },
+      "last_tree": "e4acf058b80c45e9aac370cf295a62844ab28428",
+      "awaiting_sat": false
+    },
+    "catalog": {
+      "status": "completed",
+      "revision": 2,
+      "context_signature": "01f8726d36c2f038b214cd79a3dce86543e27bb33425a9772227b91ad514fb45",
+      "attempts_used": 1,
+      "max_attempts": 3,
+      "attempts_remaining": 2,
+      "thread_id": "thread-cd81c688-19c1-4fb4-880d-19bfdb668b60",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium",
+      "last_reasoning_summary": "El lanzamiento demo y real exige que el identificador exacto figure en el catálogo activo del proveedor para el mercado correspondiente. Se conserva el bloqueo por jugador. Un catálogo inaccesible, incompleto o inválido impide generar la URL o guardar el código de defensa. Pasaron las comprobaciones estáticas y git diff --check.",
+      "last_feedback": "All acceptance tests passed.",
+      "blocked_by": [],
+      "sat": {
+        "version": 1,
+        "path": "modules/catalog/sat.v1.js",
+        "signature": "7cb91a2eb7febf4169e2336399252319c2ad4a3727cd6f9de7e80e8460644cc0",
+        "context_signature": "01f8726d36c2f038b214cd79a3dce86543e27bb33425a9772227b91ad514fb45",
+        "reason": "Reviewed R-006, R-015 and R-020 against the catalog, blocked-player and CodeIgniter endpoint contract.",
+        "status": "passed",
+        "last_result": {
+          "module_id": "catalog",
+          "sat_version": 1,
+          "status": "passed",
+          "summary": {
+            "total": 3,
+            "passed": 3,
+            "failed": 0
+          },
+          "results": [
+            {
+              "requirement_id": "R-006",
+              "property": "EGT service boundary exists",
+              "actual": "present",
+              "status": "passed"
+            },
+            {
+              "requirement_id": "R-015",
+              "property": "Game catalog data exists",
+              "actual": "present",
+              "status": "passed"
+            },
+            {
+              "requirement_id": "R-020",
+              "property": "HTTP controller boundary exists",
+              "actual": "present",
+              "status": "passed"
+            }
+          ]
+        }
+      },
+      "sat_reviews": [
+        {
+          "version": 1,
+          "signature": "7cb91a2eb7febf4169e2336399252319c2ad4a3727cd6f9de7e80e8460644cc0",
+          "reason": "Reviewed R-006, R-015 and R-020 against the catalog, blocked-player and CodeIgniter endpoint contract.",
+          "context_signature": "01f8726d36c2f038b214cd79a3dce86543e27bb33425a9772227b91ad514fb45",
+          "reviewed_at": "2026-12-11T17:37:33.407Z"
+        }
+      ],
+      "history": [
+        {
+          "revision": 2,
+          "sequence": 9,
+          "attempt": 1,
+          "attempts_used": 1,
+          "max_attempts": 3,
+          "attempts_remaining": 2,
+          "thread_id": "thread-cd81c688-19c1-4fb4-880d-19bfdb668b60",
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "medium",
+          "workspace": "/home/santix/Documents/masterbets/EGT-casino/.git/haku-worktrees/ee-88c6ec89-8b79-479c-aa05-b470b16c7220/catalog-r2-987b4ece-601b-483d-a20c-0cb7f6ab21a6",
+          "status": "completed",
+          "reasoning_summary": "El lanzamiento demo y real exige que el identificador exacto figure en el catálogo activo del proveedor para el mercado correspondiente. Se conserva el bloqueo por jugador. Un catálogo inaccesible, incompleto o inválido impide generar la URL o guardar el código de defensa. Pasaron las comprobaciones estáticas y git diff --check.",
+          "feedback": "All acceptance tests passed.",
+          "sat_version": 1,
+          "reserved_sat_version": 1,
+          "sat_result": {
+            "module_id": "catalog",
+            "sat_version": 1,
+            "status": "passed",
+            "summary": {
+              "total": 3,
+              "passed": 3,
+              "failed": 0
+            },
+            "results": [
+              {
+                "requirement_id": "R-006",
+                "property": "EGT service boundary exists",
+                "actual": "present",
+                "status": "passed"
+              },
+              {
+                "requirement_id": "R-015",
+                "property": "Game catalog data exists",
+                "actual": "present",
+                "status": "passed"
+              },
+              {
+                "requirement_id": "R-020",
+                "property": "HTTP controller boundary exists",
+                "actual": "present",
+                "status": "passed"
+              }
+            ]
+          },
+          "started_at": "2026-12-11T17:51:50.133Z",
+          "finished_at": "2026-12-11T17:54:09.387Z",
+          "sat_pending": false,
+          "cause": null
+        }
+      ],
+      "revalidations": [],
+      "workspace": "/home/santix/Documents/masterbets/EGT-casino/.git/haku-worktrees/ee-88c6ec89-8b79-479c-aa05-b470b16c7220/catalog-r2-987b4ece-601b-483d-a20c-0cb7f6ab21a6",
+      "workspace_base": "d233a7f46c364459fd27478ffb86670f686f8805",
+      "dependency_commits": {
+        "architecture": "4eedd514826b026a3f1c9bcb43c8179239e06804"
+      },
+      "awaiting_sat": false,
+      "last_tree": "1495296e151bbe5f6230ea37c4a7160112be1da4",
+      "implementation_commit": "797a2cafcbec9bdeb4183fa0ef618984b628b1a1",
+      "accepted_tree": "1495296e151bbe5f6230ea37c4a7160112be1da4"
+    },
+    "ledger": {
+      "status": "failed",
+      "revision": 2,
+      "context_signature": "957a81bb3aca23aab85fbc8b5c949d2e237b808512d1304f453b95a4f8b3a5a0",
+      "attempts_used": 3,
+      "max_attempts": 3,
+      "attempts_remaining": 0,
+      "thread_id": "thread-cd81c688-19c1-4fb4-880d-19bfdb668b60",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium",
+      "last_reasoning_summary": "El worktree conserva el DDL de las cinco tablas del ledger con las tres claves foráneas observadas. git diff HEAD --check pasó.",
+      "last_feedback": "El DDL está en sql/ledger/egt_integrated_schema.sql. La ruta externa exigida sigue fuera del área de escritura del sandbox y el archivo continúa ausente allí. La ejecución con PHP y MySQL sigue pendiente.",
+      "blocked_by": [],
+      "sat": {
+        "version": 1,
+        "path": "modules/ledger/sat.v1.js",
+        "signature": "893fe092315897a5d52f26f287689de38acc4a2e7d75758ba668d42e2736a1f9",
+        "context_signature": "957a81bb3aca23aab85fbc8b5c949d2e237b808512d1304f453b95a4f8b3a5a0",
+        "reason": "Reviewed DB-R-003 to DB-R-007 and INT-R-007 to INT-R-009 against the EGT ledger models and SQL artifact.",
+        "status": "pending",
+        "last_result": null
+      },
+      "sat_reviews": [
+        {
+          "version": 1,
+          "signature": "893fe092315897a5d52f26f287689de38acc4a2e7d75758ba668d42e2736a1f9",
+          "reason": "Reviewed DB-R-003 to DB-R-007 and INT-R-007 to INT-R-009 against the EGT ledger models and SQL artifact.",
+          "context_signature": "957a81bb3aca23aab85fbc8b5c949d2e237b808512d1304f453b95a4f8b3a5a0",
+          "reviewed_at": "2026-12-11T17:37:33.407Z"
+        }
+      ],
+      "history": [
+        {
+          "revision": 2,
+          "sequence": 10,
+          "attempt": 1,
+          "attempts_used": 1,
+          "max_attempts": 3,
+          "attempts_remaining": 2,
+          "thread_id": "thread-cd81c688-19c1-4fb4-880d-19bfdb668b60",
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "medium",
+          "workspace": "/home/santix/Documents/masterbets/EGT-casino/.git/haku-worktrees/ee-88c6ec89-8b79-479c-aa05-b470b16c7220/ledger-r2-8815ac22-1481-437d-bc62-a6a1783c3dc4",
+          "status": "failed",
+          "reasoning_summary": "Preparé el DDL de las cinco tablas del ledger con las tres claves foráneas observadas. El modelo exige los datos esenciales de una transferencia y solo completa registros en estado PENDING. Pasaron las comprobaciones equivalentes en SQLite y git diff --check.",
+          "feedback": "El DDL quedó en sql/ledger/egt_integrated_schema.sql dentro del worktree. El sandbox impidió entregarlo en la ruta externa exigida. Quedó pendiente la ejecución con PHP y MySQL.",
+          "sat_version": 1,
+          "reserved_sat_version": 1,
+          "sat_result": null,
+          "started_at": "2026-12-11T17:54:09.431Z",
+          "finished_at": "2026-12-11T17:55:24.406Z",
+          "cause": "implementation"
+        },
+        {
+          "revision": 2,
+          "sequence": 11,
+          "attempt": 2,
+          "attempts_used": 2,
+          "max_attempts": 3,
+          "attempts_remaining": 1,
+          "thread_id": "thread-cd81c688-19c1-4fb4-880d-19bfdb668b60",
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "medium",
+          "workspace": "/home/santix/Documents/masterbets/EGT-casino/.git/haku-worktrees/ee-88c6ec89-8b79-479c-aa05-b470b16c7220/ledger-r2-8815ac22-1481-437d-bc62-a6a1783c3dc4",
+          "status": "failed",
+          "reasoning_summary": "Verifiqué que el worktree conserva el DDL de las cinco tablas, las tres claves foráneas observadas y la validación que impide sobrescribir una transferencia ya procesada. git diff HEAD --check pasó.",
+          "feedback": "El DDL está en sql/ledger/egt_integrated_schema.sql dentro del worktree. El archivo sigue ausente en la ruta externa exigida, que está fuera del área de escritura del sandbox. La ejecución con PHP y MySQL sigue pendiente.",
+          "sat_version": 1,
+          "reserved_sat_version": 1,
+          "sat_result": null,
+          "started_at": "2026-12-11T17:55:24.410Z",
+          "finished_at": "2026-12-11T17:55:44.413Z",
+          "cause": "implementation"
+        },
+        {
+          "revision": 2,
+          "sequence": 12,
+          "attempt": 3,
+          "attempts_used": 3,
+          "max_attempts": 3,
+          "attempts_remaining": 0,
+          "thread_id": "thread-cd81c688-19c1-4fb4-880d-19bfdb668b60",
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "medium",
+          "workspace": "/home/santix/Documents/masterbets/EGT-casino/.git/haku-worktrees/ee-88c6ec89-8b79-479c-aa05-b470b16c7220/ledger-r2-8815ac22-1481-437d-bc62-a6a1783c3dc4",
+          "status": "failed",
+          "reasoning_summary": "El worktree conserva el DDL de las cinco tablas del ledger con las tres claves foráneas observadas. git diff HEAD --check pasó.",
+          "feedback": "El DDL está en sql/ledger/egt_integrated_schema.sql. La ruta externa exigida sigue fuera del área de escritura del sandbox y el archivo continúa ausente allí. La ejecución con PHP y MySQL sigue pendiente.",
+          "sat_version": 1,
+          "reserved_sat_version": 1,
+          "sat_result": null,
+          "started_at": "2026-12-11T17:55:44.418Z",
+          "finished_at": "2026-12-11T17:55:57.408Z",
+          "cause": "implementation"
+        }
+      ],
+      "revalidations": [],
+      "workspace": "/home/santix/Documents/masterbets/EGT-casino/.git/haku-worktrees/ee-88c6ec89-8b79-479c-aa05-b470b16c7220/ledger-r2-8815ac22-1481-437d-bc62-a6a1783c3dc4",
+      "workspace_base": "a7f44e4d9e13a8742d81b97f54f8717e225af5c1",
+      "dependency_commits": {
+        "architecture": "4eedd514826b026a3f1c9bcb43c8179239e06804"
+      },
+      "last_tree": "592509df11311568045cec61b50fdcd1aaddf910",
+      "awaiting_sat": false
+    },
+    "reporting": {
+      "status": "pending",
+      "revision": 2,
+      "context_signature": "756e8f06ea284117287288a5f7608bf291a1518e868d3b1939bfc1c8ecd1d5c5",
+      "attempts_used": 1,
+      "max_attempts": 3,
+      "attempts_remaining": 2,
+      "thread_id": "thread-cd81c688-19c1-4fb4-880d-19bfdb668b60",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium",
+      "last_reasoning_summary": null,
+      "last_feedback": "Execution paused by user. Resume with Haku -execute.",
+      "blocked_by": [],
+      "sat": {
+        "version": 1,
+        "path": "modules/reporting/sat.v1.js",
+        "signature": "8f5f25c61a0ba6ba8e44eb79c530a5c4643f6452eb3a2d8ce0d682d797f0ff80",
+        "context_signature": "756e8f06ea284117287288a5f7608bf291a1518e868d3b1939bfc1c8ecd1d5c5",
+        "reason": "Reviewed DB-R-014 to DB-R-021 and INT-R-004 to INT-R-009 against EGT totals, audit logs and SQL ownership.",
+        "status": "pending",
+        "last_result": null
+      },
+      "sat_reviews": [
+        {
+          "version": 1,
+          "signature": "8f5f25c61a0ba6ba8e44eb79c530a5c4643f6452eb3a2d8ce0d682d797f0ff80",
+          "reason": "Reviewed DB-R-014 to DB-R-021 and INT-R-004 to INT-R-009 against EGT totals, audit logs and SQL ownership.",
+          "context_signature": "756e8f06ea284117287288a5f7608bf291a1518e868d3b1939bfc1c8ecd1d5c5",
+          "reviewed_at": "2026-12-11T17:37:33.408Z"
+        }
+      ],
+      "history": [
+        {
+          "revision": 2,
+          "sequence": 13,
+          "attempt": 1,
+          "attempts_used": 1,
+          "max_attempts": 3,
+          "attempts_remaining": 2,
+          "thread_id": "thread-cd81c688-19c1-4fb4-880d-19bfdb668b60",
+          "provider": "openai",
+          "model": "gpt-6.2-sol",
+          "reasoning_effort": "medium",
+          "workspace": "/home/santix/Documents/masterbets/EGT-casino/.git/haku-worktrees/ee-88c6ec89-8b79-479c-aa05-b470b16c7220/reporting-r2-4d07e14e-91f0-4394-b165-5ea810debe70",
+          "status": "failed",
+          "reasoning_summary": null,
+          "feedback": "Execution paused by user. Resume with Haku -execute.",
+          "sat_version": 1,
+          "reserved_sat_version": 1,
+          "sat_result": null,
+          "started_at": "2026-12-11T17:55:57.456Z",
+          "finished_at": "2026-12-11T17:57:21.000Z",
+          "cause": "interrupted"
+        }
+      ],
+      "revalidations": [],
+      "workspace": "/home/santix/Documents/masterbets/EGT-casino/.git/haku-worktrees/ee-88c6ec89-8b79-479c-aa05-b470b16c7220/reporting-r2-4d07e14e-91f0-4394-b165-5ea810debe70",
+      "workspace_base": "f59f560a8354efe9ec94593ad7cd795ed51a35ee",
+      "dependency_commits": {
+        "architecture": "4eedd514826b026a3f1c9bcb43c8179239e06804"
+      }
+    },
+    "reports": {
+      "status": "pending",
+      "revision": 2,
+      "context_signature": "d9f2e11d32d4870508050083a99b6fbe78b0070929c5f60fd40c2f2b401db35c",
+      "attempts_used": 0,
+      "max_attempts": 3,
+      "attempts_remaining": 3,
+      "thread_id": null,
+      "provider": null,
+      "model": null,
+      "reasoning_effort": null,
+      "last_reasoning_summary": null,
+      "last_feedback": "Waiting for accepted dependencies: architecture",
+      "blocked_by": [],
+      "sat": {
+        "version": 1,
+        "path": "modules/reports/sat.v1.js",
+        "signature": "264c44e15bf6807c72d7013d37370fffedd6725aedb769adbc5a68384ce160f7",
+        "context_signature": "d9f2e11d32d4870508050083a99b6fbe78b0070929c5f60fd40c2f2b401db35c",
+        "reason": "Reviewed R-009 to R-011 and R-017 against the functional report service and total update boundary.",
+        "status": "pending",
+        "last_result": null
+      },
+      "sat_reviews": [
+        {
+          "version": 1,
+          "signature": "264c44e15bf6807c72d7013d37370fffedd6725aedb769adbc5a68384ce160f7",
+          "reason": "Reviewed R-009 to R-011 and R-017 against the functional report service and total update boundary.",
+          "context_signature": "d9f2e11d32d4870508050083a99b6fbe78b0070929c5f60fd40c2f2b401db35c",
+          "reviewed_at": "2026-12-11T17:37:33.408Z"
+        }
+      ],
+      "history": [],
+      "revalidations": []
+    },
+    "security": {
+      "status": "pending",
+      "revision": 2,
+      "context_signature": "0294d3970c6273d1cfc8ea30ac15d1b2d09d1187be27033fb1201f0d5ab31ef4",
+      "attempts_used": 0,
+      "max_attempts": 3,
+      "attempts_remaining": 3,
+      "thread_id": null,
+      "provider": null,
+      "model": null,
+      "reasoning_effort": null,
+      "last_reasoning_summary": null,
+      "last_feedback": "Waiting for accepted dependencies: architecture",
+      "blocked_by": [],
+      "sat": {
+        "version": 1,
+        "path": "modules/security/sat.v1.js",
+        "signature": "68f59d9ac1d0d4359daee3d5a562867e2ec02db72932fff63eba8400fd9134df",
+        "context_signature": "0294d3970c6273d1cfc8ea30ac15d1b2d09d1187be27033fb1201f0d5ab31ef4",
+        "reason": "Reviewed R-002 to R-005 and INT-R-006 against the authorization service and CodeIgniter API boundary.",
+        "status": "pending",
+        "last_result": null
+      },
+      "sat_reviews": [
+        {
+          "version": 1,
+          "signature": "68f59d9ac1d0d4359daee3d5a562867e2ec02db72932fff63eba8400fd9134df",
+          "reason": "Reviewed R-002 to R-005 and INT-R-006 against the authorization service and CodeIgniter API boundary.",
+          "context_signature": "0294d3970c6273d1cfc8ea30ac15d1b2d09d1187be27033fb1201f0d5ab31ef4",
+          "reviewed_at": "2026-12-11T17:37:33.408Z"
+        }
+      ],
+      "history": [],
+      "revalidations": []
+    },
+    "tournaments": {
+      "status": "pending",
+      "revision": 2,
+      "context_signature": "c158a949b7a8bad0d3bf92f343c42b4cf2179e5d054ba97089fce21eb0e57f06",
+      "attempts_used": 0,
+      "max_attempts": 3,
+      "attempts_remaining": 3,
+      "thread_id": null,
+      "provider": null,
+      "model": null,
+      "reasoning_effort": null,
+      "last_reasoning_summary": null,
+      "last_feedback": "Waiting for accepted dependencies: architecture",
+      "blocked_by": [],
+      "sat": {
+        "version": 1,
+        "path": "modules/tournaments/sat.v1.js",
+        "signature": "1c9fbb2417b57fa8b0dfcc45384a135674c5bd413f99c0c8103a56a900fcf568",
+        "context_signature": "c158a949b7a8bad0d3bf92f343c42b4cf2179e5d054ba97089fce21eb0e57f06",
+        "reason": "Reviewed DB-R-012, DB-R-013 and INT-R-005 to INT-R-009 against tournament and leaderboard persistence.",
+        "status": "pending",
+        "last_result": null
+      },
+      "sat_reviews": [
+        {
+          "version": 1,
+          "signature": "1c9fbb2417b57fa8b0dfcc45384a135674c5bd413f99c0c8103a56a900fcf568",
+          "reason": "Reviewed DB-R-012, DB-R-013 and INT-R-005 to INT-R-009 against tournament and leaderboard persistence.",
+          "context_signature": "c158a949b7a8bad0d3bf92f343c42b4cf2179e5d054ba97089fce21eb0e57f06",
+          "reviewed_at": "2026-12-11T17:37:33.409Z"
+        }
+      ],
+      "history": [],
+      "revalidations": []
+    },
+    "wallet": {
+      "status": "pending",
+      "revision": 2,
+      "context_signature": "056bd390ac495130b0a181245d8426c407a9ea29ee39dd628bec4bd5a4c60114",
+      "attempts_used": 0,
+      "max_attempts": 3,
+      "attempts_remaining": 3,
+      "thread_id": null,
+      "provider": null,
+      "model": null,
+      "reasoning_effort": null,
+      "last_reasoning_summary": null,
+      "last_feedback": "Waiting for accepted dependencies: architecture",
+      "blocked_by": [],
+      "sat": {
+        "version": 1,
+        "path": "modules/wallet/sat.v1.js",
+        "signature": "652a0c660fbe6128021bb9f459818fb0c123feb37eb6e54df4d4b91f75acf431",
+        "context_signature": "056bd390ac495130b0a181245d8426c407a9ea29ee39dd628bec4bd5a4c60114",
+        "reason": "Reviewed R-007 to R-013 and INT-R-006 to INT-R-007 against the wallet service, movement boundary and idempotency contract.",
+        "status": "pending",
+        "last_result": null
+      },
+      "sat_reviews": [
+        {
+          "version": 1,
+          "signature": "652a0c660fbe6128021bb9f459818fb0c123feb37eb6e54df4d4b91f75acf431",
+          "reason": "Reviewed R-007 to R-013 and INT-R-006 to INT-R-007 against the wallet service, movement boundary and idempotency contract.",
+          "context_signature": "056bd390ac495130b0a181245d8426c407a9ea29ee39dd628bec4bd5a4c60114",
+          "reviewed_at": "2026-12-11T17:37:33.409Z"
+        }
+      ],
+      "history": [],
+      "revalidations": []
+    }
+  },
+  "threads": {
+    "mono": {
+      "id": "thread-cd81c688-19c1-4fb4-880d-19bfdb668b60",
+      "session": "01a2662f-170a-7d13-8be6-3e656f87f9a5",
+      "provider": "openai",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "medium"
+    }
+  },
+  "retired_tasks": [],
+  "last_completion": {
+    "module_id": "catalog",
+    "status": "completed",
+    "attempts_used": 1,
+    "attempts_remaining": 2,
+    "thread_id": "thread-cd81c688-19c1-4fb4-880d-19bfdb668b60",
+    "last_feedback": "All acceptance tests passed.",
+    "finished_at": "2026-12-11T17:54:09.387Z"
+  }
+}
